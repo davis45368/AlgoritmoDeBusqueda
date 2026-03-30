@@ -1,0 +1,248 @@
+{
+  "sistema": "Megabús - Megacable",
+  "ciudad": "Pereira - Dosquebradas",
+  "troncales": [
+    {
+      "nombre": "Troncal 1 - Cuba - Av 30 de Agosto - Dosquebradas",
+      "ida": [
+        "Intercambiador Cuba (Guadalupe Zapata)",
+        "San Fernando",
+        "Torres de San Mateo",
+        "Estación Viajero",
+        "Av. 30 de Agosto (Maraya)",
+        "Gobernación (Parque Olaya)",
+        "Av. del Ferrocarril",
+        "Viaducto César Gaviria Trujillo",
+        "Av. Simón Bolívar",
+        "Intercambiador DQS (C.C Progreso)"
+      ],
+      "regreso": [
+        "Intercambiador DQS",
+        "Av. Simón Bolívar",
+        "Viaducto César Gaviria",
+        "Av. del Ferrocarril",
+        "Gobernación",
+        "Av. 30 de Agosto",
+        "Maraya",
+        "Torres de San Mateo",
+        "San Fernando",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Troncal 2 - Cuba - Centro - Dosquebradas",
+      "ida": [
+        "Intercambiador Cuba",
+        "San Fernando",
+        "Torres de San Mateo",
+        "Estación Viajero",
+        "Av. 30 de Agosto",
+        "Turín",
+        "Cra 8",
+        "Calle 24",
+        "Cra 10",
+        "Cra 9 Bis",
+        "Av. Ferrocarril",
+        "Viaducto",
+        "Av. Simón Bolívar",
+        "Intercambiador DQS"
+      ],
+      "regreso": [
+        "Intercambiador DQS",
+        "Av. Simón Bolívar",
+        "Viaducto",
+        "Cra 6",
+        "Calle 24",
+        "Cra 7",
+        "Maraya",
+        "Av. 30 de Agosto",
+        "Estación Viajero",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Troncal 3 - Cuba - Centro - Cuba",
+      "ida": [
+        "Intercambiador Cuba",
+        "San Fernando",
+        "Torres de San Mateo",
+        "Estación Viajero",
+        "Av. 30 de Agosto",
+        "Turín",
+        "Cra 8",
+        "Calle 24",
+        "Cra 10",
+        "Calle 13",
+        "Parque de la Libertad"
+      ],
+      "regreso": [
+        "Parque de la Libertad",
+        "Cra 6",
+        "Calle 24",
+        "Cra 7",
+        "Maraya",
+        "Av. 30 de Agosto",
+        "Intercambiador Cuba"
+      ]
+    }
+  ],
+  "rutas": [
+    {
+      "nombre": "Ruta 4 - Altagracia",
+      "ida": [
+        "Intercambiador Cuba",
+        "Clínica San Rafael",
+        "Colegio Alfonso Jaramillo",
+        "Glorieta Corales",
+        "Hospital San Joaquín",
+        "Filo Bonito",
+        "Escuela María Cristina"
+      ],
+      "regreso": [
+        "Escuela María Cristina",
+        "Filo Bonito",
+        "Hospital San Joaquín",
+        "Glorieta Corales",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 5 - Guayacanes - Cardal",
+      "ida": [
+        "Intercambiador Cuba",
+        "Corales",
+        "José María Córdoba",
+        "Comfamiliar",
+        "Guayacanes",
+        "Cardal"
+      ],
+      "regreso": [
+        "Cardal",
+        "Guayacanes",
+        "Comfamiliar",
+        "Corales",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 6 - Bombay",
+      "ida": [
+        "Intercambiador Dosquebradas",
+        "Av. Simón Bolívar",
+        "Los Naranjos",
+        "Guayacanes",
+        "Villa del Campo",
+        "Bombay"
+      ],
+      "regreso": [
+        "Bombay",
+        "Villa del Campo",
+        "Av. Simón Bolívar",
+        "Intercambiador Dosquebradas"
+      ]
+    },
+    {
+      "nombre": "Ruta 7 - Mercasa",
+      "ida": [
+        "Intercambiador Cuba",
+        "Corales",
+        "Av. Américas",
+        "UniLibre",
+        "Mercasa"
+      ],
+      "regreso": [
+        "Mercasa",
+        "Av. Américas",
+        "Corales",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 8 - Perla del Sur",
+      "ida": [
+        "Intercambiador Cuba",
+        "Corales",
+        "Portal de Corales",
+        "Perla del Sur",
+        "Bello Horizonte"
+      ],
+      "regreso": [
+        "Bello Horizonte",
+        "Perla del Sur",
+        "Corales",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 10 - 2500 Lotes",
+      "ida": [
+        "Intercambiador Cuba",
+        "La Alameda",
+        "Santa Fe",
+        "La Habana",
+        "2500 Lotes"
+      ],
+      "regreso": [
+        "2500 Lotes",
+        "La Habana",
+        "Santa Fe",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 16 - Estadio",
+      "ida": [
+        "Intercambiador Cuba",
+        "Corales",
+        "Conjunto Olímpico",
+        "Estadio"
+      ],
+      "regreso": [
+        "Estadio",
+        "Corales",
+        "Intercambiador Cuba"
+      ]
+    },
+    {
+      "nombre": "Ruta 18 - Cerritos",
+      "ida": [
+        "Estación Viajero",
+        "Unicentro",
+        "Belmonte",
+        "Cerritos"
+      ],
+      "regreso": [
+        "Cerritos",
+        "Unicentro",
+        "Estación Viajero"
+      ]
+    },
+    {
+      "nombre": "Ruta 25 - Aeropuerto",
+      "ida": [
+        "Estación Viajero",
+        "Unicentro",
+        "Aeropuerto Matecaña"
+      ],
+      "regreso": [
+        "Aeropuerto Matecaña",
+        "Av. 30 de Agosto",
+        "Estación Viajero"
+      ]
+    },
+    {
+      "nombre": "Ruta 27 - UTP",
+      "ida": [
+        "Intercambiador Cuba",
+        "Av. Américas",
+        "Terminal de Transportes",
+        "UTP"
+      ],
+      "regreso": [
+        "UTP",
+        "Terminal de Transportes",
+        "Intercambiador Cuba"
+      ]
+    }
+  ]
+}
